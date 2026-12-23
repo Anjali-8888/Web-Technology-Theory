@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Nunito, sans-serif;
+    color: #384047;
+}
+
+form {
+    width: 480px;
+    max-width: 100%;
+    margin: 10px auto;
+    padding: 10px 20px;
+    background: #f4f7f8;
+    border-radius: 8px;
+}
+
+h1 {
+    margin: 0 0 24px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+fieldset {
+    margin: 0 0 22px;
+    padding: 0 14px;
+    border: 0;
+}
+
+legend {
+    margin-bottom: 10px;
+    padding: 0;
+    font-size: 22px;
+}
+
+.number {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    margin-right: 4px;
+    background: #5fcf80;
+    color: white;
+    border-radius: 50%;
+    font-size: 17px;
+    line-height: 30px;
+    text-align: center;
+}
+
+label, .title {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+input[type="text"], input[type="email"], input[type="password"], textarea, select {
+    display: block;
+    width: 100%;
+    margin-bottom: 30px;
+    border: 0;
+    background: #e8eeef;
+    color: #8a97a0;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+    height: 49px;
+    padding: 0 15px;
+}
+
+textarea {
+    height: 67px;
+    padding: 15px;
+}
+
+select {
+    height: 32px;
+    padding: 0 6px;
+    border-radius: 2px;
+    font-family: Arial, sans-serif;
+}
+
+.light {
+    display: inline;
+    font-weight: 300;
+}
+
+.group {
+    margin-bottom: 30px;
+    line-height: 24px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    margin: 0 2px 0 0;
+}
+
+button {
+    display: block;
+    width: 100%;
+    height: 61px;
+    background: #4bc970;
+    color: white;
+    border: 1px solid #3ac162;
+    border-bottom-width: 3px;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    cursor: pointer;
+}
+
