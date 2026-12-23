@@ -1,0 +1,114 @@
+body {
+    background: #f0f4ff;
+    font-family: Poppins, sans-serif;
+}
+
+.sidebar {
+    width: 260px;
+    height: 664px;
+    margin: 10px;
+    padding: 30px;
+    background: #161a2d;
+    border-radius: 12px;
+    overflow: hidden;
+    white-space: nowrap;
+    transition: width 0.4s, padding 0.4s;
+}
+
+.logo {
+    height: 44px;
+    margin-bottom: 23px;
+}
+
+.logo-icon {
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    margin-right: 12px;
+    background: linear-gradient(135deg, #7d7bff, #4a32f0);
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: -2px;
+}
+
+.menu-title {
+    height: 47px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.sidebar .nav-link {
+    height: 40px;
+    padding: 0 15px;
+    color: white;
+    font-size: 15px;
+}
+
+.sidebar .nav-link .text {
+    margin-left: 18px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: white;
+    color: #161a2d;
+}
+
+.material-symbols-outlined {
+    flex-shrink: 0;
+    width: 22px;
+    font-size: 22px;
+}
+
+.user {
+    height: 54px;
+    margin-top: 20px;
+    padding: 0 15px;
+    background: white;
+    color: #161a2d;
+}
+
+.user .text {
+    margin-left: 13px;
+    line-height: 20px;
+}
+
+.user-name {
+    font-size: 15px;
+}
+
+.user-job {
+    font-size: 12px;
+}
+
+/* Small screen: only icons, full menu opens on hover */
+@media (max-width: 767.98px) {
+    .sidebar:not(:hover, :focus-within) {
+        width: 102px;
+        padding: 30px 25px;
+
+        .text {
+            display: none;
+        }
+
+        .logo {
+            padding-left: 4px;
+        }
+
+        .menu-title::before {
+            content: "";
+            width: 42px;
+            margin: auto;
+            border-top: 1px solid white;
+        }
+
+        .user {
+            padding: 0 6px;
+            background: none;
+        }
+
+        .user img {
+            border: 2px solid white;
+        }
+    }
+}
